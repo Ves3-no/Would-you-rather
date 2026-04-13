@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Would You Rather</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+  </head>
+  <body data-total1="{{ total1 }}" data-total2="{{ total2 }}" data-render="{{ render }}" data-total3="{{ total3 }}" data-total4="{{ total4 }}">
+    <main class="wrap">
+      <button onclick="renderquestion(0)" id="Start">Start</button>
+      
+      <div id="question"> 
+          <h2 id="question_text"></h2>
+          <div>
+          <button id="answer1" onclick="answer(1)"></button>
+          <hr>
+          <button id="answer2" onclick="answer(2)"></button>
+          </div>
+      </div>
+      <div id="answer">
+          <h2 id="question_text_a"></h2>
+          <label for="answer1_text" id="answer1_text_lable"></label>
+          <p id="answer1_text"></p>
+          <label for="answer2_text" id="answer2_text_lable"></label>
+          <p id="answer2_text"></p>
+          <button onclick="renderquestion(1)" id="next">next</button>
+          <p id="finish">You are done</p>
+          <button onclick=" window.location.href = '/data'">Se data</button>
+      </div>
+      <div id="total">       
+          
+        <button onclick=" window.location.href = '/data'">Se data</button>
+      </div>
+    </main>
+  </body>
+</html>
